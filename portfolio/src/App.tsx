@@ -6,13 +6,15 @@ import About from './componets/About'
 import Testimonials from './componets/Testimonials'
 import Qulification from './componets/Qulification'
 import Contact from './componets/Contact'
+import Home from './componets/Home'
 
 function App() {
  
   return (
     <>
     <div className='flex'>
-      <Navbar></Navbar>
+      <Navbar></Navbar> 
+      <Home></Home>
       <Routes>
         <Route path='/projects' element={<Projects/>}/> 
         <Route path='/about' element={<About/>}/> 
